@@ -3,8 +3,10 @@ An end-to-end marketing analytics project analyzing 2,600 Google Ads records (No
 
 ## Project Overview
 This repository covers data auditing, cleaning, KPI modeling, and funnel visualization across awareness, lead generation, and course conversions:
-*Data Quality & Flagging (quality_flag): Categorizes records into Complete Record, CR Recalculated, and specific missing-field flags (Missing Revenue Data, Missing Clicks, Sales with Missing Cost, Missing Conversions, Clicks without Impressions, and Missing engagement data) so incomplete rows can be filtered cleanly without losing raw records.  
-*Full-Funnel Tracking: Monitors the progression from Impressions and Clicks (Top of Funnel) to Leads (Middle of Funnel) and Conversions (Bottom of Funnel).   *Financial & Efficiency Metrics: Evaluates ROI %, ROAS, CTR, CPM, CPC, CPL, CPA, AOV, and RPC using aggregated DAX measures over matched financial pairs. 
+
+* Data Quality & Flagging (quality_flag): Categorizes records into Complete Record, CR Recalculated, and specific missing-field flags (Missing Revenue Data, Missing Clicks, Sales with Missing Cost, Missing Conversions, Clicks without Impressions, and Missing engagement data) so incomplete rows can be filtered cleanly without losing raw records.  
+* Full-Funnel Tracking: Monitors the progression from Impressions and Clicks (Top of Funnel) to Leads (Middle of Funnel) and Conversions (Bottom of Funnel).
+* Financial & Efficiency Metrics: Evaluates ROI %, ROAS, CTR, CPM, CPC, CPL, CPA, AOV, and RPC using aggregated DAX measures over matched financial pairs. 
 
 ## Dashboard Structure
 * Page 1 — Data Overview: Record quality breakdown, overall marketing funnel overview, and core profitability KPIs (ROAS and ROI).
